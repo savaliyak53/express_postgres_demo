@@ -1,4 +1,4 @@
-import sequelize from "../config/database.js";
+import sequelize from "../config/clients/database.js";
 import User from "./User.js";
 import Post from "./Post.js";
 import Comment from "./Comment.js";
