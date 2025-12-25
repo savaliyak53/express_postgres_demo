@@ -2,6 +2,7 @@ import { User, Post, Comment } from "../../models/index.js";
 
 export const getAllUsers = async (query = {}) => {
   const { includePosts, includeComments } = query;
+
   const include = [];
 
   if (includePosts === "true") {

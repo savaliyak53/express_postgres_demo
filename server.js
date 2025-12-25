@@ -2,7 +2,7 @@ import express from "express";
 import http from "http";
 import { connectDatabase } from "./models/index.js";
 import routes from "./routes/index.js";
-import config from "./config/index.js";
+import config from "./config/clients/index.js";
 
 const app = express();
 

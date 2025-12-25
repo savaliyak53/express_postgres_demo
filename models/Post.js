@@ -24,8 +24,8 @@ const Post = sequelize.define(
         model: "users",
         key: "id",
       },
-      onDelete: "CASCADE",
-      onUpdate: "CASCADE",
+      onDelete: "CASCADE", //If the parent is deleted, automatically delete the related child records.
+      onUpdate: "CASCADE", //If the parent’s primary key changes, update the foreign key in child records.
     },
     createdAt: {
       type: DataTypes.DATE,
